@@ -56,11 +56,17 @@ gradle.properties                                  版本配置
 
 当前为 CC0-1.0（沿用 Fabric 官方模板）。发布前请按你的需要更换 `LICENSE` 和 `fabric.mod.json` 里的 `license`。
 
+## 自动编译
+
+`push` 到 GitHub 后，Actions 会自动用 JDK 21 执行 `./gradlew build`，并在 Actions 的 Artifacts 里提供 `mymod-1.0.0.jar`。工作流文件在 `.github/workflows/build.yml`。
+
 ## 推送 GitHub
 
-仓库已初始化为本地 git 仓库（见下方提示）。推送到 GitHub 前：
+仓库地址：<https://github.com/MC-blone/mc>（当前为私有仓库，可在 Settings 里改为公开）。
 
-1. 在 GitHub 新建空仓库，不要勾选自动生成 README。
+推送到 GitHub 前：
+
+1. 在 GitHub 新建空仓库（远程仓库已创建则跳过），不要勾选自动生成 README。
 2. 添加远端并推送：
 
 ```bash
