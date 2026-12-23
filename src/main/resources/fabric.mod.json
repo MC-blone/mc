@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "mymod",
+	"version": "${version}",
+	"name": "My Mod",
+	"description": "A Fabric mod for Minecraft 1.21.1.",
+	"authors": [
+		"Your Name"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.mymod.MyMod"
+		],
+		"client": [
+			"com.example.mymod.client.MyModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
